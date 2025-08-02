@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="post">
+    <label>Nombre:</label><br>
+    <input type="text" name="nombre" value="{{ alumno[1] }}" required><br>
+    <label>Apellido:</label><br>
+    <input type="text" name="apellido" value="{{ alumno[2] }}" required><br>
+    <label>Edad:</label><br>
+    <input type="number" name="edad" value="{{ alumno[3] }}" required><br><br>
+    <button type="submit">Actualizar</button>
+</form>
+<a href="/">Volver</a>
+{% endblock %}

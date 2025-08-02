@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<a href="/crear">Ingresar alumno</a>
+<table border="1" cellpadding="5" cellspacing="0">
+    <tr>
+        <th>ID</th><th>Nombre</th><th>Apellido</th><th>Edad</th><th>Acciones</th>
+    </tr>
+    {% for alumno in alumnos %}
+    <tr>
+        <td>{{ alumno[0] }}</td>
+        <td>{{ alumno[1] }}</td>
+        <td>{{ alumno[2] }}</td>
+        <td>{{ alumno[3] }}</td>
+        <td>
+            <a href="/editar/{{ alumno[0] }}">Editar</a> |
+            <a href="/eliminar/{{ alumno[0] }}">Eliminar</a>
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
